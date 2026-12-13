@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Rủi ro thiên tai – Anh Sơn</string>
+    <string name="widget_description">Chỉ số rủi ro R, mưa 24 giờ tới và nút gửi báo cáo, mở bản đồ, gọi 112</string>
+    <string name="widget_loading">ĐANG TẢI…</string>
+    <string name="widget_refresh">Làm mới</string>
+    <string name="widget_report">＋ Báo cáo</string>
+    <string name="widget_map">Bản đồ</string>
+    <string name="widget_call">Gọi 112</string>
+
+    <style name="WidgetChip">
+        <item name="android:layout_height">32dp</item>
+        <item name="android:background">@drawable/widget_chip</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
